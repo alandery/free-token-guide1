@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Token Guide - AI 免费额度一站式攻略</title>
+  <meta name="description" content="汇集 DeepSeek、OpenAI、Claude、Gemini 等 AI 厂商的免费 Token 计划和申请攻略">
+  <meta name="keywords" content="免费Token, AI API, DeepSeek, OpenAI, Claude, 免费额度">
+  <link rel="canonical" href="https://alandry.github.io/free-token-guide/">
+
+  <meta property="og:title" content="Free Token Guide - AI 免费额度一站式攻略">
+  <meta property="og:description" content="发现所有 AI 厂商的免费 Token 活动，手把手申请攻略">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alandry.github.io/free-token-guide/">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <div class="logo-icon">F</div>
+        Free Token Guide
+      </a>
+      <ul class="nav-links">
+        <li><a href="#offers">活动汇总</a></li>
+        <li><a href="#plan">实施方案</a></li>
+        <li><a href="#architecture">技术架构</a></li>
+        <li><a href="https://github.com/alandry/free-token-guide" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        开源项目 · 社区共建
+      </div>
+      <h1>AI 免费额度<br>一站式攻略</h1>
+      <p>汇集 DeepSeek、OpenAI、Claude、Gemini 等厂商的免费 Token 活动，让你不错过任何薅羊毛机会。</p>
+      <div class="hero-buttons">
+        <a href="#offers" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          浏览活动
+        </a>
+        <a href="#plan" class="btn btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          查看方案
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section" style="padding-top: 2rem;">
+    <div class="container">
+      <div class="stats-bar">
+        <div class="stat-item">
+          <div class="stat-number" id="stat-active">0</div>
+          <div class="stat-label">进行中活动</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="stat-companies">0</div>
+          <div class="stat-label">覆盖厂商</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="stat-featured">0</div>
+          <div class="stat-label">精选推荐</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers Section -->
+  <section id="offers" class="section">
+    <div class="container">
+      <h2 class="section-title">免费 Token 活动汇总</h2>
+      <p class="section-subtitle">实时收集各 AI 厂商的免费额度活动，点击卡片查看详细申请攻略</p>
+
+      <div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; justify-content: center; align-items: center;">
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="featured">精选</button>
+          <button class="filter-btn" data-filter="注册赠送">注册赠送</button>
+          <button class="filter-btn" data-filter="试用额度">试用额度</button>
+          <button class="filter-btn" data-filter="免费层级">免费层级</button>
+        </div>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="搜索厂商或活动..."
+          style="padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid var(--border); font-size: 0.875rem; min-width: 200px;"
+        >
+      </div>
+
+      <div class="offers-grid" id="offers-container">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan Section -->
+  <section id="plan" class="section" style="background: white; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <h2 class="section-title">从想法到落地的完整方案</h2>
+      <p class="section-subtitle">本项目不仅是一个网站，更是一套可复制的方法论</p>
+
+      <!-- Phase Cards -->
+      <div class="plan-grid">
+        <div class="plan-card">
+          <div class="plan-header">
+            <div class="plan-number">1</div>
+            <div>
+              <div class="plan-title">想法验证</div>
+              <div class="plan-subtitle">需求分析 · 竞品调研</div>
+            </div>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>确定核心价值主张</li>
+              <li>分析目标用户痛点</li>
+              <li>竞品差异化定位</li>
+              <li>设定成功指标</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-header">
+            <div class="plan-number">2</div>
+            <div>
+              <div class="plan-title">需求定义</div>
+              <div class="plan-subtitle">功能规划 · 数据模型</div>
+            </div>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>MVP 功能清单</li>
+              <li>用户旅程设计</li>
+              <li>JSON 数据模型定义</li>
+              <li>页面结构规划</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-header">
+            <div class="plan-number">3</div>
+            <div>
+              <div class="plan-title">架构设计</div>
+              <div class="plan-subtitle">技术选型 · 系统架构</div>
+            </div>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>前端框架对比决策</li>
+              <li>数据存储方案设计</li>
+              <li>GitHub Pages 部署架构</li>
+              <li>自动化数据流设计</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-header">
+            <div class="plan-number">4</div>
+            <div>
+              <div class="plan-title">数据收集</div>
+              <div class="plan-subtitle">合规策略 · 自动化</div>
+            </div>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>分级数据源策略</li>
+              <li>公众号合规处理方案</li>
+              <li>用户投稿审核流程</li>
+              <li>数据质量控制机制</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-header">
+            <div class="plan-number">5</div>
+            <div>
+              <div class="plan-title">实施开发</div>
+              <div class="plan-subtitle">开发计划 · 代码规范</div>
+            </div>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>4 阶段开发路线图</li>
+              <li>JavaScript / JSON 规范</li>
+              <li>前端路由与缓存设计</li>
+              <li>本地开发环境搭建</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card">
+          <div class="plan-header">
+            <div class="plan-number">6</div>
+            <div>
+              <div class="plan-title">部署运营</div>
+              <div class="plan-subtitle">上线 · SEO · 推广</div>
+            </div>
+          </div>
+          <div class="plan-body">
+            <ul>
+              <li>GitHub Pages 自动部署</li>
+              <li>SEO 与结构化数据</li>
+              <li>国内外推广渠道</li>
+              <li>内容运营与维护</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detailed Plan Tabs -->
+      <div style="margin-top: 3rem;">
+        <div class="tabs">
+          <button class="tab active" data-tab="idea">1. 想法验证</button>
+          <button class="tab" data-tab="requirements">2. 需求定义</button>
+          <button class="tab" data-tab="architecture">3. 架构设计</button>
+          <button class="tab" data-tab="data">4. 数据收集</button>
+          <button class="tab" data-tab="implementation">5. 实施开发</button>
+          <button class="tab" data-tab="deployment">6. 部署运营</button>
+        </div>
+
+        <div class="tab-content active" id="tab-idea">
+          <div class="markdown-body">
+            <h2>阶段一：想法验证与需求分析</h2>
+            <h3>项目背景</h3>
+            <p>随着大语言模型（LLM）和 AI 服务的爆发式增长，各大厂商为了吸引开发者，纷纷推出免费 Token 计划。但这些信息分散在各个平台的公告、公众号、推特中，用户需要关注数十个渠道才能不错过机会。</p>
+            <h3>核心价值主张</h3>
+            <blockquote style="background: var(--bg); padding: 1rem 1.5rem; border-left: 4px solid var(--primary); margin: 1rem 0; font-style: italic;">
+              让开发者用最少的时间，发现最多的免费 AI 资源。
+            </blockquote>
+            <h3>竞品分析结论</h3>
+            <table>
+              <tr><th>竞品</th><th>劣势</th><th>我们的优势</th></tr>
+              <tr><td>Reddit / 论坛</td><td>信息杂乱，难检索</td><td>结构化数据，支持筛选搜索</td></tr>
+              <tr><td>各厂商官网</td><td>分散，需逐个查看</td><td>一站式聚合，实时更新</td></tr>
+              <tr><td>知乎 / 专栏</td><td>更新慢，无聚合</td><td>社区众包 + 自动化结合</td></tr>
+            </table>
+            <h3>目标用户</h3>
+            <ul>
+              <li><strong>独立开发者</strong>：想低成本尝试各种 AI API</li>
+              <li><strong>学生/研究者</strong>：预算有限，需要免费资源</li>
+              <li><strong>初创公司</strong>：前期控制成本，对比各平台效果</li>
+              <li><strong>AI 爱好者</strong>：追新，不错过任何试用机会</li>
+            </ul>
+            <h3>成功指标</h3>
+            <table>
+              <tr><th>指标</th><th>3个月目标</th><th>6个月目标</th></tr>
+              <tr><td>收录活动数</td><td>30+</td><td>100+</td></tr>
+              <tr><td>月访问量</td><td>1,000</td><td>10,000</td></tr>
+              <tr><td>GitHub Stars</td><td>50</td><td>500</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-requirements">
+          <div class="markdown-body">
+            <h2>阶段二：需求定义与功能规划</h2>
+            <h3>MVP 核心功能</h3>
+            <table>
+              <tr><th>优先级</th><th>功能</th><th>说明</th></tr>
+              <tr><td>P0</td><td>活动列表页</td><td>展示所有免费 Token 活动卡片</td></tr>
+              <tr><td>P0</td><td>活动详情页</td><td>申请条件、步骤、链接、有效期</td></tr>
+              <tr><td>P0</td><td>分类筛选</td><td>按厂商、类型、状态筛选</td></tr>
+              <tr><td>P1</td><td>状态标记</td><td>进行中 / 即将结束 / 已过期</td></tr>
+              <tr><td>P1</td><td>用户投稿</td><td>通过 GitHub Issue 提交新活动</td></tr>
+              <tr><td>P2</td><td>订阅更新</td><td>邮件订阅或 RSS 推送新活动</td></tr>
+            </table>
+            <h3>数据模型设计</h3>
+            <p>每条活动记录包含以下字段：</p>
+            <ul>
+              <li><code>id</code>：唯一标识（kebab-case）</li>
+              <li><code>company</code>：厂商名称</li>
+              <li><code>title</code>：活动标题</li>
+              <li><code>type</code>：活动类型（注册赠送 / 试用额度 / 学生优惠等）</li>
+              <li><code>status</code>：状态（active / ending-soon / expired）</li>
+              <li><code>amount</code>：额度描述</li>
+              <li><code>requirements</code>：申请条件数组</li>
+              <li><code>steps</code>：申请步骤数组（含标题、内容、链接）</li>
+              <li><code>officialLink</code>：官方申请链接</li>
+              <li><code>lastVerified</code>：最后验证日期</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-architecture">
+          <div class="markdown-body">
+            <h2>阶段三：架构设计与技术选型</h2>
+            <h3>设计原则</h3>
+            <ol>
+              <li><strong>极简优先</strong>：使用最少的技术栈实现最大价值</li>
+              <li><strong>静态优先</strong>：优先使用静态站点，降低运维成本</li>
+              <li><strong>数据驱动</strong>：内容以 JSON 形式管理，易于协作</li>
+              <li><strong>自动化</strong>：数据更新和部署全流程自动化</li>
+            </ol>
+            <h3>技术栈决策</h3>
+            <table>
+              <tr><th>层级</th><th>选择</th><th>理由</th></tr>
+              <tr><td>前端</td><td>HTML5 + CSS3 + Vanilla JS</td><td>零构建，GitHub Pages 原生支持</td></tr>
+              <tr><td>样式</td><td>纯 CSS 自定义属性</td><td>轻量，无外部依赖</td></tr>
+              <tr><td>数据</td><td>JSON 静态文件</td><td>简单高效，易于版本控制</td></tr>
+              <tr><td>抓取</td><td>Python + GitHub Actions</td><td>定时任务，自动化更新</td></tr>
+              <tr><td>部署</td><td>GitHub Pages</td><td>免费、稳定、自带 CDN</td></tr>
+            </table>
+            <h3>数据流设计</h3>
+            <pre>用户投稿 / 自动抓取 → 创建 GitHub Issue → 维护者审核 → 编辑 JSON → Push 到 main → GitHub Actions 自动部署到 Pages</pre>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-data">
+          <div class="markdown-body">
+            <h2>阶段四：数据收集策略与合规方案</h2>
+            <h3>核心原则</h3>
+            <p><strong>合法、合规、尊重版权</strong> 是数据收集的底线。优先使用官方公开渠道，遵守 robots.txt，不抓取付费内容。</p>
+            <h3>数据源分级</h3>
+            <table>
+              <tr><th>优先级</th><th>渠道</th><th>方法</th></tr>
+              <tr><td>Tier 1</td><td>官方公开 API</td><td>RSS / API 文档</td></tr>
+              <tr><td>Tier 2</td><td>官方网页公告</td><td>定时检查 DOM 变化</td></tr>
+              <tr><td>Tier 3</td><td>社交媒体</td><td>Twitter 列表 / Discord Webhook</td></tr>
+              <tr><td>Tier 4</td><td>用户投稿</td><td>GitHub Issue 表单</td></tr>
+            </table>
+            <h3>微信公众号特殊处理</h3>
+            <p>微信公众号反爬严格，推荐采用以下合规方式：</p>
+            <ul>
+              <li><strong>人工订阅 + 手动录入</strong>：维护者关注目标公众号，收到推送后手动录入关键信息</li>
+              <li><strong>用户投稿</strong>：用户阅读公众号后提交活动结构化信息，引导阅读原文保护版权</li>
+            </ul>
+            <h3>版权保护</h3>
+            <ul>
+              <li>不转载公众号全文，仅提取活动名称、有效期、领取条件等事实信息</li>
+              <li>提供原文链接，引导用户到官方渠道阅读详情</li>
+              <li>如厂商提出异议，立即下架相关内容</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-implementation">
+          <div class="markdown-body">
+            <h2>阶段五：实施开发与里程碑</h2>
+            <h3>Phase 1: MVP（第 1-2 周）</h3>
+            <ul>
+              <li>创建项目仓库和目录结构</li>
+              <li>编写完整方案文档</li>
+              <li>搭建静态网站框架</li>
+              <li>创建示例数据（5-10 个真实活动）</li>
+              <li>实现前端路由和活动列表</li>
+              <li>部署到 GitHub Pages</li>
+            </ul>
+            <h3>Phase 2: 内容建设（第 3-4 周）</h3>
+            <ul>
+              <li>收集 30+ 个真实免费 Token 活动</li>
+              <li>为每个活动编写详细申请攻略</li>
+              <li>添加厂商 Logo 和视觉素材</li>
+              <li>设置 GitHub Issue 投稿模板</li>
+            </ul>
+            <h3>Phase 3: 自动化（第 5-6 周）</h3>
+            <ul>
+              <li>编写 Python 抓取脚本</li>
+              <li>配置 GitHub Actions 定时任务</li>
+              <li>实现数据校验脚本</li>
+              <li>添加 RSS 订阅功能</li>
+            </ul>
+            <h3>Phase 4: 优化与推广（第 7-8 周）</h3>
+            <ul>
+              <li>SEO 优化（meta 标签、sitemap）</li>
+              <li>性能优化（图片懒加载、JSON 分包）</li>
+              <li>多语言支持（中英双语）</li>
+              <li>社区推广（V2EX、掘金、Reddit 等）</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-deployment">
+          <div class="markdown-body">
+            <h2>阶段六：部署上线与运营推广</h2>
+            <h3>GitHub Pages 部署步骤</h3>
+            <ol>
+              <li>在 GitHub 创建仓库 <code>alandry/free-token-guide</code></li>
+              <li>将代码推送到仓库</li>
+              <li>进入 Settings → Pages，选择 "Deploy from a branch"</li>
+              <li>Branch 选择 "main"，文件夹选择 "/ (root)"</li>
+              <li>（可选）添加自定义域名和 CNAME 文件</li>
+            </ol>
+            <h3>SEO 要点</h3>
+            <ul>
+              <li>每个页面有独立的 title 和 meta description</li>
+              <li>Open Graph 标签完善社交分享卡片</li>
+              <li>Schema.org 结构化数据标记</li>
+              <li>提交 sitemap.xml 到 Google Search Console</li>
+            </ul>
+            <h3>推广渠道</h3>
+            <table>
+              <tr><th>国内</th><th>国际</th></tr>
+              <tr><td>V2EX 分享创造</td><td>Reddit r/LocalLLaMA</td></tr>
+              <tr><td>掘金 / 知乎</td><td>Twitter / X</td></tr>
+              <tr><td>即刻 App</td><td>Hacker News Show</td></tr>
+              <tr><td>微信公众号</td><td>Product Hunt</td></tr>
+            </table>
+            <h3>上线检查清单</h3>
+            <ul>
+              <li>网站正常访问，所有链接有效</li>
+              <li>移动端显示正常</li>
+              <li>至少 10 条真实活动数据</li>
+              <li>SEO meta 标签完整</li>
+              <li>README 和贡献文档完整</li>
+              <li>开源许可证已添加</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture Section -->
+  <section id="architecture" class="section">
+    <div class="container">
+      <h2 class="section-title">系统架构</h2>
+      <p class="section-subtitle">极简架构，零服务器成本，全自动化运维</p>
+      <div class="arch-diagram">
+        <pre>
+┌─────────────────────────────────────────────────────────────┐
+│                        用户层                                │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐   │
+│  │  浏览器   │  │  搜索引擎 │  │  RSS客户端│  │  第三方App│   │
+│  └────┬─────┘  └────┬─────┘  └────┬─────┘  └────┬─────┘   │
+└───────┼─────────────┼─────────────┼─────────────┼──────────┘
+        │             │             │             │
+        ▼             ▼             ▼             ▼
+┌─────────────────────────────────────────────────────────────┐
+│                      前端展示层                              │
+│                    GitHub Pages                              │
+│  ┌──────────────────────────────────────────────────────┐   │
+│  │  Vanilla JS + CSS3                                   │   │
+│  │  - 客户端渲染 JSON 数据                               │   │
+│  │  - 响应式设计                                        │   │
+│  │  - Hash 路由 SPA                                     │   │
+│  └──────────────────────────────────────────────────────┘   │
+└─────────────────────────────────────────────────────────────┘
+        ▲
+        │ 读取静态文件
+        ▼
+┌─────────────────────────────────────────────────────────────┐
+│                      数据层                                  │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
+│  │  offers.json │  │companies.json│  │  config.json │      │
+│  │  (活动数据)   │  │  (厂商信息)   │  │  (站点配置)   │      │
+│  └──────────────┘  └──────────────┘  └──────────────┘      │
+└─────────────────────────────────────────────────────────────┘
+        ▲
+        │ Git Push
+        ▼
+┌─────────────────────────────────────────────────────────────┐
+│                     数据收集层                               │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
+│  │ GitHub Issues │  │  自动化脚本   │  │  人工审核     │      │
+│  │ (用户投稿)    │  │ (定时抓取)   │  │ (内容把关)    │      │
+│  └──────────────┘  └──────────────┘  └──────────────┘      │
+└─────────────────────────────────────────────────────────────┘
+        </pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-section">
+        <h2>一起构建这个开源项目</h2>
+        <p>Free Token Guide 是一个社区驱动的开源项目，欢迎提交新活动、完善攻略、改进代码。</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="https://github.com/alandry/free-token-guide" target="_blank" rel="noopener" class="btn btn-primary" style="font-size: 1rem; padding: 0.875rem 2rem;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            Star on GitHub
+          </a>
+          <a href="#" class="btn btn-secondary" style="background: rgba(255,255,255,0.1); color: white; border-color: rgba(255,255,255,0.2); font-size: 1rem; padding: 0.875rem 2rem;">
+            提交新活动
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Free Token Guide</div>
+          <p class="footer-desc">AI 免费额度一站式攻略<br>开源 · 免费 · 社区驱动</p>
+        </div>
+        <div class="footer-links">
+          <h4>项目</h4>
+          <ul>
+            <li><a href="#offers">活动汇总</a></li>
+            <li><a href="#plan">实施方案</a></li>
+            <li><a href="#architecture">技术架构</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>参与</h4>
+          <ul>
+            <li><a href="https://github.com/alandry/free-token-guide/issues" target="_blank" rel="noopener">提交活动</a></li>
+            <li><a href="https://github.com/alandry/free-token-guide/blob/main/docs/05-implementation.md" target="_blank" rel="noopener">贡献指南</a></li>
+            <li><a href="https://github.com/alandry/free-token-guide" target="_blank" rel="noopener">GitHub 仓库</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>声明</h4>
+          <ul>
+            <li><a href="#">免责声明</a></li>
+            <li><a href="#">隐私政策</a></li>
+            <li><a href="#">使用条款</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p> 2024 Free Token Guide. 由 <a href="https://github.com/alandry" target="_blank" rel="noopener" style="color: var(--primary); text-decoration: none;">alandry</a> 发起构建。</p>
+        <p style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.7;">所有活动信息以官方最新公告为准，本站仅做信息汇总。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="offer-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <div class="modal-title">活动详情</div>
+        <button class="modal-close" id="modal-close">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
