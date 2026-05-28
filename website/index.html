@@ -6,16 +6,40 @@
   <title>Free Token Guide - AI 免费额度一站式攻略</title>
   <meta name="description" content="汇集 DeepSeek、OpenAI、Claude、Gemini 等 AI 厂商的免费 Token 计划和申请攻略">
   <meta name="keywords" content="免费Token, AI API, DeepSeek, OpenAI, Claude, 免费额度">
-  <link rel="canonical" href="https://alandry.github.io/free-token-guide/">
+  <link rel="canonical" href="https://alandery.github.io/free-token-guide1/">
 
   <meta property="og:title" content="Free Token Guide - AI 免费额度一站式攻略">
   <meta property="og:description" content="发现所有 AI 厂商的免费 Token 活动，手把手申请攻略">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://alandry.github.io/free-token-guide/">
+  <meta property="og:url" content="https://alandery.github.io/free-token-guide1/">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <linearGradient id="gradPrimary" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+      </linearGradient>
+      <linearGradient id="gradSuccess" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#34d399;stop-opacity:1" />
+      </linearGradient>
+      <linearGradient id="gradAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:1" />
+      </linearGradient>
+      <linearGradient id="gradDark" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#334155;stop-opacity:1" />
+      </linearGradient>
+      <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+        <polygon points="0 0, 10 3.5, 0 7" fill="#94a3b8" />
+      </marker>
+    </defs>
+  </svg>
 
   <!-- Navigation -->
   <nav class="navbar">
@@ -28,7 +52,7 @@
         <li><a href="#offers">活动汇总</a></li>
         <li><a href="#plan">实施方案</a></li>
         <li><a href="#architecture">技术架构</a></li>
-        <li><a href="https://github.com/alandry/free-token-guide" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/alandery/free-token-guide1" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
     </div>
   </nav>
@@ -89,17 +113,10 @@
           <button class="filter-btn" data-filter="试用额度">试用额度</button>
           <button class="filter-btn" data-filter="免费层级">免费层级</button>
         </div>
-        <input
-          type="text"
-          id="search-input"
-          placeholder="搜索厂商或活动..."
-          style="padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid var(--border); font-size: 0.875rem; min-width: 200px;"
-        >
+        <input type="text" id="search-input" placeholder="搜索厂商或活动..." style="padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid var(--border); font-size: 0.875rem; min-width: 200px;">
       </div>
 
-      <div class="offers-grid" id="offers-container">
-        <!-- Rendered by JS -->
-      </div>
+      <div class="offers-grid" id="offers-container"></div>
     </div>
   </section>
 
@@ -109,7 +126,6 @@
       <h2 class="section-title">从想法到落地的完整方案</h2>
       <p class="section-subtitle">本项目不仅是一个网站，更是一套可复制的方法论</p>
 
-      <!-- Phase Cards -->
       <div class="plan-grid">
         <div class="plan-card">
           <div class="plan-header">
@@ -120,12 +136,7 @@
             </div>
           </div>
           <div class="plan-body">
-            <ul>
-              <li>确定核心价值主张</li>
-              <li>分析目标用户痛点</li>
-              <li>竞品差异化定位</li>
-              <li>设定成功指标</li>
-            </ul>
+            <ul><li>确定核心价值主张</li><li>分析目标用户痛点</li><li>竞品差异化定位</li><li>设定成功指标</li></ul>
           </div>
         </div>
         <div class="plan-card">
@@ -137,12 +148,7 @@
             </div>
           </div>
           <div class="plan-body">
-            <ul>
-              <li>MVP 功能清单</li>
-              <li>用户旅程设计</li>
-              <li>JSON 数据模型定义</li>
-              <li>页面结构规划</li>
-            </ul>
+            <ul><li>MVP 功能清单</li><li>用户旅程设计</li><li>JSON 数据模型定义</li><li>页面结构规划</li></ul>
           </div>
         </div>
         <div class="plan-card">
@@ -154,12 +160,7 @@
             </div>
           </div>
           <div class="plan-body">
-            <ul>
-              <li>前端框架对比决策</li>
-              <li>数据存储方案设计</li>
-              <li>GitHub Pages 部署架构</li>
-              <li>自动化数据流设计</li>
-            </ul>
+            <ul><li>前端框架对比决策</li><li>数据存储方案设计</li><li>GitHub Pages 部署架构</li><li>自动化数据流设计</li></ul>
           </div>
         </div>
         <div class="plan-card">
@@ -171,12 +172,7 @@
             </div>
           </div>
           <div class="plan-body">
-            <ul>
-              <li>分级数据源策略</li>
-              <li>公众号合规处理方案</li>
-              <li>用户投稿审核流程</li>
-              <li>数据质量控制机制</li>
-            </ul>
+            <ul><li>分级数据源策略</li><li>公众号合规处理方案</li><li>用户投稿审核流程</li><li>数据质量控制机制</li></ul>
           </div>
         </div>
         <div class="plan-card">
@@ -188,12 +184,7 @@
             </div>
           </div>
           <div class="plan-body">
-            <ul>
-              <li>4 阶段开发路线图</li>
-              <li>JavaScript / JSON 规范</li>
-              <li>前端路由与缓存设计</li>
-              <li>本地开发环境搭建</li>
-            </ul>
+            <ul><li>4 阶段开发路线图</li><li>JavaScript / JSON 规范</li><li>前端路由与缓存设计</li><li>本地开发环境搭建</li></ul>
           </div>
         </div>
         <div class="plan-card">
@@ -205,17 +196,11 @@
             </div>
           </div>
           <div class="plan-body">
-            <ul>
-              <li>GitHub Pages 自动部署</li>
-              <li>SEO 与结构化数据</li>
-              <li>国内外推广渠道</li>
-              <li>内容运营与维护</li>
-            </ul>
+            <ul><li>GitHub Pages 自动部署</li><li>SEO 与结构化数据</li><li>国内外推广渠道</li><li>内容运营与维护</li></ul>
           </div>
         </div>
       </div>
 
-      <!-- Detailed Plan Tabs -->
       <div style="margin-top: 3rem;">
         <div class="tabs">
           <button class="tab active" data-tab="idea">1. 想法验证</button>
@@ -226,29 +211,113 @@
           <button class="tab" data-tab="deployment">6. 部署运营</button>
         </div>
 
+        <!-- ==================== TAB 1: 想法验证 ==================== -->
         <div class="tab-content active" id="tab-idea">
           <div class="markdown-body">
             <h2>阶段一：想法验证与需求分析</h2>
+
+            <div class="chart-container">
+              <div class="chart-title">竞品能力对比分析</div>
+              <svg class="svg-chart" viewBox="0 0 720 280" width="720" height="280">
+                <text x="20" y="25" font-size="13" font-weight="600" fill="#64748b">维度</text>
+                <text x="280" y="25" font-size="13" font-weight="600" fill="#64748b">Reddit/论坛</text>
+                <text x="420" y="25" font-size="13" font-weight="600" fill="#64748b">厂商官网</text>
+                <text x="560" y="25" font-size="13" font-weight="600" fill="#2563eb">Free Token Guide</text>
+
+                <text x="20" y="65" font-size="12" fill="#475569">信息聚合度</text>
+                <rect x="260" y="50" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="260" y="50" width="35" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="400" y="50" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="400" y="50" width="25" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="540" y="50" width="100" height="20" rx="4" fill="#dbeafe"/>
+                <rect x="540" y="50" width="95" height="20" rx="4" fill="url(#gradPrimary)"/>
+
+                <text x="20" y="105" font-size="12" fill="#475569">检索效率</text>
+                <rect x="260" y="90" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="260" y="90" width="30" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="400" y="90" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="400" y="90" width="20" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="540" y="90" width="100" height="20" rx="4" fill="#dbeafe"/>
+                <rect x="540" y="90" width="90" height="20" rx="4" fill="url(#gradPrimary)"/>
+
+                <text x="20" y="145" font-size="12" fill="#475569">更新时效</text>
+                <rect x="260" y="130" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="260" y="130" width="70" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="400" y="130" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="400" y="130" width="85" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="540" y="130" width="100" height="20" rx="4" fill="#dbeafe"/>
+                <rect x="540" y="130" width="88" height="20" rx="4" fill="url(#gradPrimary)"/>
+
+                <text x="20" y="185" font-size="12" fill="#475569">攻略深度</text>
+                <rect x="260" y="170" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="260" y="170" width="40" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="400" y="170" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="400" y="170" width="60" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="540" y="170" width="100" height="20" rx="4" fill="#dbeafe"/>
+                <rect x="540" y="170" width="92" height="20" rx="4" fill="url(#gradPrimary)"/>
+
+                <text x="20" y="225" font-size="12" fill="#475569">社区协作</text>
+                <rect x="260" y="210" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="260" y="210" width="75" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="400" y="210" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="400" y="210" width="10" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="540" y="210" width="100" height="20" rx="4" fill="#dbeafe"/>
+                <rect x="540" y="210" width="85" height="20" rx="4" fill="url(#gradPrimary)"/>
+
+                <text x="20" y="265" font-size="12" fill="#475569">成本可控</text>
+                <rect x="260" y="250" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="260" y="250" width="80" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="400" y="250" width="100" height="20" rx="4" fill="#e2e8f0"/>
+                <rect x="400" y="250" width="90" height="20" rx="4" fill="#cbd5e1"/>
+                <rect x="540" y="250" width="100" height="20" rx="4" fill="#dbeafe"/>
+                <rect x="540" y="250" width="98" height="20" rx="4" fill="url(#gradPrimary)"/>
+              </svg>
+              <div class="chart-caption">数据来源：基于公开产品特性分析 | 满分 100%</div>
+            </div>
+
+            <div class="chart-container">
+              <div class="chart-title">目标用户画像</div>
+              <svg class="svg-chart" viewBox="0 0 720 200" width="720" height="200">
+                <rect x="20" y="20" width="150" height="160" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+                <circle cx="95" cy="60" r="24" fill="url(#gradPrimary)"/>
+                <text x="95" y="67" text-anchor="middle" font-size="18" fill="white">&#128104;&#8205;&#128187;</text>
+                <text x="95" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">独立开发者</text>
+                <text x="95" y="125" text-anchor="middle" font-size="11" fill="#64748b">低成本尝试</text>
+                <text x="95" y="142" text-anchor="middle" font-size="11" fill="#64748b">多种 AI API</text>
+                <text x="95" y="159" text-anchor="middle" font-size="11" fill="#64748b">对比选型</text>
+
+                <rect x="200" y="20" width="150" height="160" rx="12" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="2"/>
+                <circle cx="275" cy="60" r="24" fill="url(#gradSuccess)"/>
+                <text x="275" y="67" text-anchor="middle" font-size="18" fill="white">&#127891;</text>
+                <text x="275" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">学生/研究者</text>
+                <text x="275" y="125" text-anchor="middle" font-size="11" fill="#64748b">预算有限</text>
+                <text x="275" y="142" text-anchor="middle" font-size="11" fill="#64748b">论文/项目</text>
+                <text x="275" y="159" text-anchor="middle" font-size="11" fill="#64748b">免费资源</text>
+
+                <rect x="380" y="20" width="150" height="160" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="2"/>
+                <circle cx="455" cy="60" r="24" fill="url(#gradAccent)"/>
+                <text x="455" y="67" text-anchor="middle" font-size="18" fill="white">&#127970;</text>
+                <text x="455" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">初创公司</text>
+                <text x="455" y="125" text-anchor="middle" font-size="11" fill="#64748b">前期控成本</text>
+                <text x="455" y="142" text-anchor="middle" font-size="11" fill="#64748b">多平台测试</text>
+                <text x="455" y="159" text-anchor="middle" font-size="11" fill="#64748b">快速验证</text>
+
+                <rect x="560" y="20" width="150" height="160" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+                <circle cx="635" cy="60" r="24" fill="url(#gradDark)"/>
+                <text x="635" y="67" text-anchor="middle" font-size="18" fill="white">&#129302;</text>
+                <text x="635" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">AI 爱好者</text>
+                <text x="635" y="125" text-anchor="middle" font-size="11" fill="#64748b">追新尝鲜</text>
+                <text x="635" y="142" text-anchor="middle" font-size="11" fill="#64748b">不错过活动</text>
+                <text x="635" y="159" text-anchor="middle" font-size="11" fill="#64748b">收藏攻略</text>
+              </svg>
+            </div>
+
             <h3>项目背景</h3>
             <p>随着大语言模型（LLM）和 AI 服务的爆发式增长，各大厂商为了吸引开发者，纷纷推出免费 Token 计划。但这些信息分散在各个平台的公告、公众号、推特中，用户需要关注数十个渠道才能不错过机会。</p>
             <h3>核心价值主张</h3>
             <blockquote style="background: var(--bg); padding: 1rem 1.5rem; border-left: 4px solid var(--primary); margin: 1rem 0; font-style: italic;">
               让开发者用最少的时间，发现最多的免费 AI 资源。
             </blockquote>
-            <h3>竞品分析结论</h3>
-            <table>
-              <tr><th>竞品</th><th>劣势</th><th>我们的优势</th></tr>
-              <tr><td>Reddit / 论坛</td><td>信息杂乱，难检索</td><td>结构化数据，支持筛选搜索</td></tr>
-              <tr><td>各厂商官网</td><td>分散，需逐个查看</td><td>一站式聚合，实时更新</td></tr>
-              <tr><td>知乎 / 专栏</td><td>更新慢，无聚合</td><td>社区众包 + 自动化结合</td></tr>
-            </table>
-            <h3>目标用户</h3>
-            <ul>
-              <li><strong>独立开发者</strong>：想低成本尝试各种 AI API</li>
-              <li><strong>学生/研究者</strong>：预算有限，需要免费资源</li>
-              <li><strong>初创公司</strong>：前期控制成本，对比各平台效果</li>
-              <li><strong>AI 爱好者</strong>：追新，不错过任何试用机会</li>
-            </ul>
             <h3>成功指标</h3>
             <table>
               <tr><th>指标</th><th>3个月目标</th><th>6个月目标</th></tr>
@@ -259,19 +328,103 @@
           </div>
         </div>
 
+        <!-- ==================== TAB 2: 需求定义 ==================== -->
         <div class="tab-content" id="tab-requirements">
           <div class="markdown-body">
             <h2>阶段二：需求定义与功能规划</h2>
-            <h3>MVP 核心功能</h3>
-            <table>
-              <tr><th>优先级</th><th>功能</th><th>说明</th></tr>
-              <tr><td>P0</td><td>活动列表页</td><td>展示所有免费 Token 活动卡片</td></tr>
-              <tr><td>P0</td><td>活动详情页</td><td>申请条件、步骤、链接、有效期</td></tr>
-              <tr><td>P0</td><td>分类筛选</td><td>按厂商、类型、状态筛选</td></tr>
-              <tr><td>P1</td><td>状态标记</td><td>进行中 / 即将结束 / 已过期</td></tr>
-              <tr><td>P1</td><td>用户投稿</td><td>通过 GitHub Issue 提交新活动</td></tr>
-              <tr><td>P2</td><td>订阅更新</td><td>邮件订阅或 RSS 推送新活动</td></tr>
-            </table>
+
+            <div class="chart-container">
+              <div class="chart-title">功能优先级矩阵（MoSCoW 法则）</div>
+              <svg class="svg-chart" viewBox="0 0 640 340" width="640" height="340">
+                <text x="320" y="22" text-anchor="middle" font-size="12" font-weight="700" fill="#ef4444">必须有 (Must Have)</text>
+                <rect x="20" y="32" width="290" height="130" rx="10" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+                <rect x="30" y="45" width="12" height="12" rx="3" fill="#ef4444"/>
+                <text x="48" y="55" font-size="11" font-weight="600" fill="#1e293b">活动列表页</text>
+                <rect x="30" y="68" width="12" height="12" rx="3" fill="#ef4444"/>
+                <text x="48" y="78" font-size="11" font-weight="600" fill="#1e293b">活动详情页（含攻略）</text>
+                <rect x="30" y="91" width="12" height="12" rx="3" fill="#ef4444"/>
+                <text x="48" y="101" font-size="11" font-weight="600" fill="#1e293b">分类筛选与搜索</text>
+                <rect x="30" y="114" width="12" height="12" rx="3" fill="#ef4444"/>
+                <text x="48" y="124" font-size="11" font-weight="600" fill="#1e293b">响应式移动端适配</text>
+                <rect x="30" y="137" width="12" height="12" rx="3" fill="#ef4444"/>
+                <text x="48" y="147" font-size="11" font-weight="600" fill="#1e293b">GitHub Pages 部署</text>
+
+                <text x="480" y="22" text-anchor="middle" font-size="12" font-weight="700" fill="#f59e0b">应该有 (Should Have)</text>
+                <rect x="330" y="32" width="290" height="130" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1"/>
+                <rect x="340" y="45" width="12" height="12" rx="3" fill="#f59e0b"/>
+                <text x="358" y="55" font-size="11" font-weight="600" fill="#1e293b">状态标记（进行中/过期）</text>
+                <rect x="340" y="68" width="12" height="12" rx="3" fill="#f59e0b"/>
+                <text x="358" y="78" font-size="11" font-weight="600" fill="#1e293b">有效期倒计时</text>
+                <rect x="340" y="91" width="12" height="12" rx="3" fill="#f59e0b"/>
+                <text x="358" y="101" font-size="11" font-weight="600" fill="#1e293b">用户投稿入口</text>
+                <rect x="340" y="114" width="12" height="12" rx="3" fill="#f59e0b"/>
+                <text x="358" y="124" font-size="11" font-weight="600" fill="#1e293b">SEO 基础优化</text>
+
+                <text x="165" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">可以有 (Could Have)</text>
+                <rect x="20" y="192" width="290" height="130" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+                <rect x="30" y="205" width="12" height="12" rx="3" fill="#2563eb"/>
+                <text x="48" y="215" font-size="11" font-weight="600" fill="#1e293b">邮件/RSS 订阅</text>
+                <rect x="30" y="228" width="12" height="12" rx="3" fill="#2563eb"/>
+                <text x="48" y="238" font-size="11" font-weight="600" fill="#1e293b">第三方 JSON API</text>
+                <rect x="30" y="251" width="12" height="12" rx="3" fill="#2563eb"/>
+                <text x="48" y="261" font-size="11" font-weight="600" fill="#1e293b">深色模式切换</text>
+                <rect x="30" y="274" width="12" height="12" rx="3" fill="#2563eb"/>
+                <text x="48" y="284" font-size="11" font-weight="600" fill="#1e293b">活动到期提醒</text>
+
+                <text x="480" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">暂不做 (Won't Have)</text>
+                <rect x="330" y="192" width="290" height="130" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+                <rect x="340" y="205" width="12" height="12" rx="3" fill="#94a3b8"/>
+                <text x="358" y="215" font-size="11" font-weight="600" fill="#64748b">用户登录系统</text>
+                <rect x="340" y="228" width="12" height="12" rx="3" fill="#94a3b8"/>
+                <text x="358" y="238" font-size="11" font-weight="600" fill="#64748b">后台管理系统</text>
+                <rect x="340" y="251" width="12" height="12" rx="3" fill="#94a3b8"/>
+                <text x="358" y="261" font-size="11" font-weight="600" fill="#64748b">数据库服务器</text>
+                <rect x="340" y="274" width="12" height="12" rx="3" fill="#94a3b8"/>
+                <text x="358" y="284" font-size="11" font-weight="600" fill="#64748b">付费会员体系</text>
+              </svg>
+            </div>
+
+            <div class="chart-container">
+              <div class="chart-title">用户旅程流程图</div>
+              <svg class="svg-chart" viewBox="0 0 720 140" width="720" height="140">
+                <defs>
+                  <linearGradient id="journeyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#2563eb"/>
+                    <stop offset="100%" style="stop-color:#10b981"/>
+                  </linearGradient>
+                </defs>
+                <rect x="20" y="30" width="100" height="60" rx="10" fill="url(#gradPrimary)"/>
+                <text x="70" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="white">搜索发现</text>
+                <text x="70" y="72" text-anchor="middle" font-size="9" fill="#dbeafe">Google/社交</text>
+                <polygon points="125,55 140,60 125,65" fill="#94a3b8"/>
+
+                <rect x="150" y="30" width="100" height="60" rx="10" fill="url(#gradPrimary)"/>
+                <text x="200" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="white">浏览筛选</text>
+                <text x="200" y="72" text-anchor="middle" font-size="9" fill="#dbeafe">按类型/厂商</text>
+                <polygon points="255,55 270,60 255,65" fill="#94a3b8"/>
+
+                <rect x="280" y="30" width="100" height="60" rx="10" fill="url(#gradPrimary)"/>
+                <text x="330" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="white">查看详情</text>
+                <text x="330" y="72" text-anchor="middle" font-size="9" fill="#dbeafe">攻略+链接</text>
+                <polygon points="385,55 400,60 385,65" fill="#94a3b8"/>
+
+                <rect x="410" y="30" width="100" height="60" rx="10" fill="url(#gradSuccess)"/>
+                <text x="460" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="white">官网申请</text>
+                <text x="460" y="72" text-anchor="middle" font-size="9" fill="#d1fae5">跳转申请</text>
+                <polygon points="515,55 530,60 515,65" fill="#94a3b8"/>
+
+                <rect x="540" y="30" width="100" height="60" rx="10" fill="#f59e0b"/>
+                <text x="590" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="white">领取成功</text>
+                <text x="590" y="72" text-anchor="middle" font-size="9" fill="#fef3c7">标记已领</text>
+
+                <text x="70" y="115" text-anchor="middle" font-size="10" fill="#64748b">触达</text>
+                <text x="200" y="115" text-anchor="middle" font-size="10" fill="#64748b">决策</text>
+                <text x="330" y="115" text-anchor="middle" font-size="10" fill="#64748b">了解</text>
+                <text x="460" y="115" text-anchor="middle" font-size="10" fill="#64748b">行动</text>
+                <text x="590" y="115" text-anchor="middle" font-size="10" fill="#64748b">留存</text>
+              </svg>
+            </div>
+
             <h3>数据模型设计</h3>
             <p>每条活动记录包含以下字段：</p>
             <ul>
@@ -289,9 +442,98 @@
           </div>
         </div>
 
+        <!-- ==================== TAB 3: 架构设计 ==================== -->
         <div class="tab-content" id="tab-architecture">
           <div class="markdown-body">
             <h2>阶段三：架构设计与技术选型</h2>
+
+            <div class="chart-container">
+              <div class="chart-title">技术栈对比决策</div>
+              <svg class="svg-chart" viewBox="0 0 720 260" width="720" height="260">
+                <text x="360" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">前端方案对比</text>
+
+                <rect x="20" y="40" width="210" height="190" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+                <text x="125" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">React + Next.js</text>
+                <text x="125" y="90" text-anchor="middle" font-size="11" fill="#64748b">生态丰富</text>
+                <text x="125" y="110" text-anchor="middle" font-size="11" fill="#64748b">SSR 友好</text>
+                <text x="125" y="140" text-anchor="middle" font-size="20" fill="#ef4444">&#10060;</text>
+                <text x="125" y="165" text-anchor="middle" font-size="11" fill="#ef4444">构建复杂，过度设计</text>
+
+                <rect x="255" y="40" width="210" height="190" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+                <text x="360" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">Vue + Vite</text>
+                <text x="360" y="90" text-anchor="middle" font-size="11" fill="#64748b">轻量易上手</text>
+                <text x="360" y="110" text-anchor="middle" font-size="11" fill="#64748b">仍需构建步骤</text>
+                <text x="360" y="140" text-anchor="middle" font-size="20" fill="#ef4444">&#10060;</text>
+                <text x="360" y="165" text-anchor="middle" font-size="11" fill="#ef4444">不够极简</text>
+
+                <rect x="490" y="40" width="210" height="190" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+                <text x="595" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">HTML + JS + CSS</text>
+                <text x="595" y="90" text-anchor="middle" font-size="11" fill="#475569">零构建工具</text>
+                <text x="595" y="110" text-anchor="middle" font-size="11" fill="#475569">GitHub Pages 原生支持</text>
+                <text x="595" y="140" text-anchor="middle" font-size="20" fill="#10b981">&#9989;</text>
+                <text x="595" y="165" text-anchor="middle" font-size="11" fill="#2563eb">MVP 首选方案</text>
+              </svg>
+              <div class="chart-caption">决策依据：最小维护成本 + GitHub Pages 兼容性 + 零服务器依赖</div>
+            </div>
+
+            <div class="chart-container">
+              <div class="chart-title">数据流架构图</div>
+              <svg class="svg-chart" viewBox="0 0 720 420" width="720" height="420">
+                <!-- Data Sources -->
+                <rect x="20" y="20" width="130" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+                <text x="85" y="45" text-anchor="middle" font-size="11" fill="#1e293b">官方 RSS/API</text>
+
+                <rect x="170" y="20" width="130" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+                <text x="235" y="45" text-anchor="middle" font-size="11" fill="#1e293b">官网公告页</text>
+
+                <rect x="320" y="20" width="130" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+                <text x="385" y="45" text-anchor="middle" font-size="11" fill="#1e293b">社交媒体</text>
+
+                <rect x="470" y="20" width="130" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+                <text x="535" y="45" text-anchor="middle" font-size="11" fill="#1e293b">用户投稿</text>
+
+                <!-- Arrows down -->
+                <line x1="85" y1="65" x2="85" y2="90" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+                <line x1="235" y1="65" x2="235" y2="90" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+                <line x1="385" y1="65" x2="385" y2="90" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+                <line x1="535" y1="65" x2="535" y2="90" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <!-- Collection Layer -->
+                <rect x="20" y="100" width="680" height="60" rx="10" fill="url(#gradDark)"/>
+                <text x="360" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="white">数据收集层</text>
+                <text x="360" y="145" text-anchor="middle" font-size="11" fill="#94a3b8">Python 抓取脚本 · GitHub Issues · 人工审核</text>
+
+                <!-- Arrow down -->
+                <line x1="360" y1="165" x2="360" y2="190" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <!-- Data Layer -->
+                <rect x="150" y="200" width="420" height="60" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+                <text x="360" y="225" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">数据层（JSON 静态文件）</text>
+                <text x="360" y="245" text-anchor="middle" font-size="11" fill="#64748b">offers.json · companies.json · config.json</text>
+
+                <!-- Arrow down -->
+                <line x1="360" y1="265" x2="360" y2="290" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <!-- Frontend Layer -->
+                <rect x="150" y="300" width="420" height="60" rx="10" fill="url(#gradPrimary)"/>
+                <text x="360" y="325" text-anchor="middle" font-size="12" font-weight="700" fill="white">前端展示层（GitHub Pages）</text>
+                <text x="360" y="345" text-anchor="middle" font-size="11" fill="#dbeafe">Vanilla JS + CSS3 · 客户端渲染 · 响应式设计</text>
+
+                <!-- Users -->
+                <rect x="250" y="380" width="80" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1"/>
+                <text x="290" y="400" text-anchor="middle" font-size="10" fill="#166534">浏览器用户</text>
+                <line x1="290" y1="380" x2="290" y2="365" stroke="#94a3b8" stroke-width="1"/>
+
+                <rect x="350" y="380" width="80" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1"/>
+                <text x="390" y="400" text-anchor="middle" font-size="10" fill="#166534">搜索引擎</text>
+                <line x1="390" y1="380" x2="390" y2="365" stroke="#94a3b8" stroke-width="1"/>
+
+                <rect x="450" y="380" width="80" height="30" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1"/>
+                <text x="490" y="400" text-anchor="middle" font-size="10" fill="#166534">RSS 客户端</text>
+                <line x1="490" y1="380" x2="490" y2="365" stroke="#94a3b8" stroke-width="1"/>
+              </svg>
+            </div>
+
             <h3>设计原则</h3>
             <ol>
               <li><strong>极简优先</strong>：使用最少的技术栈实现最大价值</li>
@@ -308,24 +550,72 @@
               <tr><td>抓取</td><td>Python + GitHub Actions</td><td>定时任务，自动化更新</td></tr>
               <tr><td>部署</td><td>GitHub Pages</td><td>免费、稳定、自带 CDN</td></tr>
             </table>
-            <h3>数据流设计</h3>
-            <pre>用户投稿 / 自动抓取 → 创建 GitHub Issue → 维护者审核 → 编辑 JSON → Push 到 main → GitHub Actions 自动部署到 Pages</pre>
           </div>
         </div>
 
+        <!-- ==================== TAB 4: 数据收集 ==================== -->
         <div class="tab-content" id="tab-data">
           <div class="markdown-body">
             <h2>阶段四：数据收集策略与合规方案</h2>
+
+            <div class="chart-container">
+              <div class="chart-title">数据源分级金字塔</div>
+              <svg class="svg-chart" viewBox="0 0 640 300" width="640" height="300">
+                <!-- Pyramid tiers -->
+                <polygon points="320,20 420,80 220,80" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+                <text x="320" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">Tier 1：官方公开 API</text>
+                <text x="320" y="78" text-anchor="middle" font-size="10" fill="#64748b">RSS / API 文档 · 最优先</text>
+
+                <polygon points="180,85 480,85 440,145 220,145" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+                <text x="320" y="115" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Tier 2：官方网页公告</text>
+                <text x="320" y="132" text-anchor="middle" font-size="10" fill="#64748b">定时检查 DOM 变化</text>
+
+                <polygon points="140,150 500,150 460,210 180,210" fill="#93c5fd" stroke="#2563eb" stroke-width="1"/>
+                <text x="320" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Tier 3：社交媒体监控</text>
+                <text x="320" y="197" text-anchor="middle" font-size="10" fill="#475569">Twitter / Discord / 社区</text>
+
+                <polygon points="100,215 540,215 500,280 140,280" fill="#60a5fa" stroke="#2563eb" stroke-width="1"/>
+                <text x="320" y="245" text-anchor="middle" font-size="12" font-weight="600" fill="white">Tier 4：用户投稿 / 众包</text>
+                <text x="320" y="262" text-anchor="middle" font-size="10" fill="#dbeafe">GitHub Issue 表单 · 人工审核</text>
+              </svg>
+              <div class="chart-caption">优先级从上到下递减：官方渠道 > 网页公告 > 社交媒体 > 众包投稿</div>
+            </div>
+
+            <div class="chart-container">
+              <div class="chart-title">自动化数据收集流程</div>
+              <svg class="svg-chart" viewBox="0 0 720 180" width="720" height="180">
+                <rect x="10" y="50" width="120" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+                <text x="70" y="72" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">GitHub Actions</text>
+                <text x="70" y="88" text-anchor="middle" font-size="9" fill="#64748b">每日定时触发</text>
+                <line x1="130" y1="75" x2="155" y2="75" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <rect x="160" y="50" width="120" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+                <text x="220" y="72" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">Python 脚本</text>
+                <text x="220" y="88" text-anchor="middle" font-size="9" fill="#64748b">检查各数据源</text>
+                <line x1="280" y1="75" x2="305" y2="75" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <rect x="310" y="50" width="120" height="50" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1"/>
+                <text x="370" y="72" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">变化检测</text>
+                <text x="370" y="88" text-anchor="middle" font-size="9" fill="#64748b">发现新活动?</text>
+                <line x1="430" y1="75" x2="455" y2="75" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <rect x="460" y="50" width="120" height="50" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1"/>
+                <text x="520" y="72" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">创建 GitHub Issue</text>
+                <text x="520" y="88" text-anchor="middle" font-size="9" fill="#64748b">通知维护者审核</text>
+                <line x1="580" y1="75" x2="605" y2="75" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <rect x="610" y="50" width="100" height="50" rx="8" fill="#f0fdf4" stroke="#10b981" stroke-width="1"/>
+                <text x="660" y="72" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">人工确认</text>
+                <text x="660" y="88" text-anchor="middle" font-size="9" fill="#64748b">合并到主分支</text>
+
+                <!-- No change branch -->
+                <line x1="370" y1="100" x2="370" y2="130" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4"/>
+                <text x="375" y="125" font-size="9" fill="#94a3b8">无变化则跳过</text>
+              </svg>
+            </div>
+
             <h3>核心原则</h3>
             <p><strong>合法、合规、尊重版权</strong> 是数据收集的底线。优先使用官方公开渠道，遵守 robots.txt，不抓取付费内容。</p>
-            <h3>数据源分级</h3>
-            <table>
-              <tr><th>优先级</th><th>渠道</th><th>方法</th></tr>
-              <tr><td>Tier 1</td><td>官方公开 API</td><td>RSS / API 文档</td></tr>
-              <tr><td>Tier 2</td><td>官方网页公告</td><td>定时检查 DOM 变化</td></tr>
-              <tr><td>Tier 3</td><td>社交媒体</td><td>Twitter 列表 / Discord Webhook</td></tr>
-              <tr><td>Tier 4</td><td>用户投稿</td><td>GitHub Issue 表单</td></tr>
-            </table>
             <h3>微信公众号特殊处理</h3>
             <p>微信公众号反爬严格，推荐采用以下合规方式：</p>
             <ul>
@@ -341,9 +631,73 @@
           </div>
         </div>
 
+        <!-- ==================== TAB 5: 实施开发 ==================== -->
         <div class="tab-content" id="tab-implementation">
           <div class="markdown-body">
             <h2>阶段五：实施开发与里程碑</h2>
+
+            <div class="chart-container">
+              <div class="chart-title">8周开发路线图</div>
+              <svg class="svg-chart" viewBox="0 0 780 240" width="780" height="240">
+                <!-- Timeline bar -->
+                <line x1="50" y1="40" x2="730" y2="40" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+
+                <!-- Phase 1 -->
+                <circle cx="90" cy="40" r="8" fill="#2563eb"/>
+                <rect x="50" y="65" width="100" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+                <text x="100" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#2563eb">Phase 1: MVP</text>
+                <text x="100" y="98" text-anchor="middle" font-size="9" fill="#475569">第 1-2 周</text>
+                <text x="100" y="115" text-anchor="middle" font-size="9" fill="#64748b">框架+数据</text>
+                <text x="100" y="130" text-anchor="middle" font-size="9" fill="#64748b">部署上线</text>
+
+                <!-- Phase 2 -->
+                <circle cx="250" cy="40" r="8" fill="#2563eb"/>
+                <rect x="210" y="65" width="100" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+                <text x="260" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#2563eb">Phase 2: 内容</text>
+                <text x="260" y="98" text-anchor="middle" font-size="9" fill="#475569">第 3-4 周</text>
+                <text x="260" y="115" text-anchor="middle" font-size="9" fill="#64748b">30+ 活动</text>
+                <text x="260" y="130" text-anchor="middle" font-size="9" fill="#64748b">详细攻略</text>
+
+                <!-- Phase 3 -->
+                <circle cx="410" cy="40" r="8" fill="#f59e0b"/>
+                <rect x="370" y="65" width="100" height="70" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1"/>
+                <text x="420" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#f59e0b">Phase 3: 自动化</text>
+                <text x="420" y="98" text-anchor="middle" font-size="9" fill="#475569">第 5-6 周</text>
+                <text x="420" y="115" text-anchor="middle" font-size="9" fill="#64748b">Python 抓取</text>
+                <text x="420" y="130" text-anchor="middle" font-size="9" fill="#64748b">Actions 定时</text>
+
+                <!-- Phase 4 -->
+                <circle cx="570" cy="40" r="8" fill="#10b981"/>
+                <rect x="530" y="65" width="100" height="70" rx="8" fill="#f0fdf4" stroke="#10b981" stroke-width="1"/>
+                <text x="580" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#10b981">Phase 4: 推广</text>
+                <text x="580" y="98" text-anchor="middle" font-size="9" fill="#475569">第 7-8 周</text>
+                <text x="580" y="115" text-anchor="middle" font-size="9" fill="#64748b">SEO 优化</text>
+                <text x="580" y="130" text-anchor="middle" font-size="9" fill="#64748b">社区推广</text>
+
+                <!-- Arrow to future -->
+                <circle cx="690" cy="40" r="6" fill="#cbd5e1"/>
+                <text x="690" y="82" text-anchor="middle" font-size="9" fill="#94a3b8">持续迭代</text>
+                <text x="690" y="98" text-anchor="middle" font-size="9" fill="#94a3b8">...</text>
+
+                <!-- Milestones -->
+                <rect x="50" y="165" width="140" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+                <text x="120" y="185" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">MVP 上线</text>
+                <text x="120" y="202" text-anchor="middle" font-size="9" fill="#64748b">第 2 周末</text>
+
+                <rect x="210" y="165" width="140" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+                <text x="280" y="185" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">内容充实</text>
+                <text x="280" y="202" text-anchor="middle" font-size="9" fill="#64748b">第 4 周末</text>
+
+                <rect x="370" y="165" width="140" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+                <text x="440" y="185" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">自动化就绪</text>
+                <text x="440" y="202" text-anchor="middle" font-size="9" fill="#64748b">第 6 周末</text>
+
+                <rect x="530" y="165" width="140" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+                <text x="600" y="185" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">正式推广</text>
+                <text x="600" y="202" text-anchor="middle" font-size="9" fill="#64748b">第 8 周末</text>
+              </svg>
+            </div>
+
             <h3>Phase 1: MVP（第 1-2 周）</h3>
             <ul>
               <li>创建项目仓库和目录结构</li>
@@ -377,17 +731,97 @@
           </div>
         </div>
 
+        <!-- ==================== TAB 6: 部署运营 ==================== -->
         <div class="tab-content" id="tab-deployment">
           <div class="markdown-body">
             <h2>阶段六：部署上线与运营推广</h2>
-            <h3>GitHub Pages 部署步骤</h3>
-            <ol>
-              <li>在 GitHub 创建仓库 <code>alandry/free-token-guide</code></li>
-              <li>将代码推送到仓库</li>
-              <li>进入 Settings → Pages，选择 "Deploy from a branch"</li>
-              <li>Branch 选择 "main"，文件夹选择 "/ (root)"</li>
-              <li>（可选）添加自定义域名和 CNAME 文件</li>
-            </ol>
+
+            <div class="chart-container">
+              <div class="chart-title">GitHub Pages 部署流程</div>
+              <svg class="svg-chart" viewBox="0 0 720 180" width="720" height="180">
+                <rect x="10" y="55" width="120" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+                <text x="70" y="77" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">创建仓库</text>
+                <text x="70" y="93" text-anchor="middle" font-size="9" fill="#64748b">free-token-guide1</text>
+                <line x1="130" y1="80" x2="155" y2="80" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <rect x="160" y="55" width="120" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+                <text x="220" y="77" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">推送代码</text>
+                <text x="220" y="93" text-anchor="middle" font-size="9" fill="#64748b">git push</text>
+                <line x1="280" y1="80" x2="305" y2="80" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <rect x="310" y="55" width="120" height="50" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1"/>
+                <text x="370" y="77" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">开启 Pages</text>
+                <text x="370" y="93" text-anchor="middle" font-size="9" fill="#64748b">Settings → Pages</text>
+                <line x1="430" y1="80" x2="455" y2="80" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <rect x="460" y="55" width="120" height="50" rx="8" fill="#f0fdf4" stroke="#10b981" stroke-width="1"/>
+                <text x="520" y="77" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">自动部署</text>
+                <text x="520" y="93" text-anchor="middle" font-size="9" fill="#64748b">Actions 工作流</text>
+                <line x1="580" y1="80" x2="605" y2="80" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <rect x="610" y="55" width="100" height="50" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1"/>
+                <text x="660" y="77" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">网站上线</text>
+                <text x="660" y="93" text-anchor="middle" font-size="9" fill="#64748b">1-2 分钟生效</text>
+
+                <text x="360" y="145" text-anchor="middle" font-size="11" fill="#64748b">后续每次 push 到 main 分支，Actions 会自动重新部署</text>
+              </svg>
+            </div>
+
+            <div class="chart-container">
+              <div class="chart-title">推广渠道分布图</div>
+              <svg class="svg-chart" viewBox="0 0 720 260" width="720" height="260">
+                <!-- Domestic -->
+                <rect x="20" y="20" width="320" height="220" rx="12" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+                <text x="180" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#ef4444">&#127464;&#127475; 国内渠道</text>
+
+                <circle cx="80" cy="80" r="22" fill="#fee2e2"/>
+                <text x="80" y="86" text-anchor="middle" font-size="10" font-weight="600" fill="#991b1b">V2EX</text>
+
+                <circle cx="160" cy="80" r="22" fill="#fee2e2"/>
+                <text x="160" y="86" text-anchor="middle" font-size="10" font-weight="600" fill="#991b1b">掘金</text>
+
+                <circle cx="240" cy="80" r="22" fill="#fee2e2"/>
+                <text x="240" y="86" text-anchor="middle" font-size="10" font-weight="600" fill="#991b1b">知乎</text>
+
+                <circle cx="80" cy="140" r="22" fill="#fee2e2"/>
+                <text x="80" y="146" text-anchor="middle" font-size="10" font-weight="600" fill="#991b1b">即刻</text>
+
+                <circle cx="160" cy="140" r="22" fill="#fee2e2"/>
+                <text x="160" y="146" text-anchor="middle" font-size="10" font-weight="600" fill="#991b1b">公众号</text>
+
+                <circle cx="240" cy="140" r="22" fill="#fee2e2"/>
+                <text x="240" y="146" text-anchor="middle" font-size="10" font-weight="600" fill="#991b1b">沸点</text>
+
+                <text x="180" y="195" text-anchor="middle" font-size="10" fill="#64748b">优势：中文受众精准</text>
+                <text x="180" y="212" text-anchor="middle" font-size="10" fill="#64748b">策略：技术社区首发 + 公众号沉淀</text>
+
+                <!-- International -->
+                <rect x="380" y="20" width="320" height="220" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+                <text x="540" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">&#127758; 国际渠道</text>
+
+                <circle cx="440" cy="80" r="22" fill="#dbeafe"/>
+                <text x="440" y="86" text-anchor="middle" font-size="9" font-weight="600" fill="#1e3a8a">Reddit</text>
+
+                <circle cx="520" cy="80" r="22" fill="#dbeafe"/>
+                <text x="520" y="86" text-anchor="middle" font-size="9" font-weight="600" fill="#1e3a8a">Twitter/X</text>
+
+                <circle cx="600" cy="80" r="22" fill="#dbeafe"/>
+                <text x="600" y="86" text-anchor="middle" font-size="9" font-weight="600" fill="#1e3a8a">HN</text>
+
+                <circle cx="440" cy="140" r="22" fill="#dbeafe"/>
+                <text x="440" y="146" text-anchor="middle" font-size="9" font-weight="600" fill="#1e3a8a">Discord</text>
+
+                <circle cx="520" cy="140" r="22" fill="#dbeafe"/>
+                <text x="520" y="146" text-anchor="middle" font-size="9" font-weight="600" fill="#1e3a8a">ProductHunt</text>
+
+                <circle cx="600" cy="140" r="22" fill="#dbeafe"/>
+                <text x="600" y="146" text-anchor="middle" font-size="9" font-weight="600" fill="#1e3a8a">Dev.to</text>
+
+                <text x="540" y="195" text-anchor="middle" font-size="10" fill="#64748b">优势：开发者聚集，Star 增长快</text>
+                <text x="540" y="212" text-anchor="middle" font-size="10" fill="#64748b">策略：Show HN + Reddit  AMA</text>
+              </svg>
+            </div>
+
             <h3>SEO 要点</h3>
             <ul>
               <li>每个页面有独立的 title 和 meta description</li>
@@ -395,14 +829,6 @@
               <li>Schema.org 结构化数据标记</li>
               <li>提交 sitemap.xml 到 Google Search Console</li>
             </ul>
-            <h3>推广渠道</h3>
-            <table>
-              <tr><th>国内</th><th>国际</th></tr>
-              <tr><td>V2EX 分享创造</td><td>Reddit r/LocalLLaMA</td></tr>
-              <tr><td>掘金 / 知乎</td><td>Twitter / X</td></tr>
-              <tr><td>即刻 App</td><td>Hacker News Show</td></tr>
-              <tr><td>微信公众号</td><td>Product Hunt</td></tr>
-            </table>
             <h3>上线检查清单</h3>
             <ul>
               <li>网站正常访问，所有链接有效</li>
@@ -423,47 +849,66 @@
     <div class="container">
       <h2 class="section-title">系统架构</h2>
       <p class="section-subtitle">极简架构，零服务器成本，全自动化运维</p>
-      <div class="arch-diagram">
-        <pre>
-┌─────────────────────────────────────────────────────────────┐
-│                        用户层                                │
-│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐   │
-│  │  浏览器   │  │  搜索引擎 │  │  RSS客户端│  │  第三方App│   │
-│  └────┬─────┘  └────┬─────┘  └────┬─────┘  └────┬─────┘   │
-└───────┼─────────────┼─────────────┼─────────────┼──────────┘
-        │             │             │             │
-        ▼             ▼             ▼             ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      前端展示层                              │
-│                    GitHub Pages                              │
-│  ┌──────────────────────────────────────────────────────┐   │
-│  │  Vanilla JS + CSS3                                   │   │
-│  │  - 客户端渲染 JSON 数据                               │   │
-│  │  - 响应式设计                                        │   │
-│  │  - Hash 路由 SPA                                     │   │
-│  └──────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
-        ▲
-        │ 读取静态文件
-        ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      数据层                                  │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
-│  │  offers.json │  │companies.json│  │  config.json │      │
-│  │  (活动数据)   │  │  (厂商信息)   │  │  (站点配置)   │      │
-│  └──────────────┘  └──────────────┘  └──────────────┘      │
-└─────────────────────────────────────────────────────────────┘
-        ▲
-        │ Git Push
-        ▼
-┌─────────────────────────────────────────────────────────────┐
-│                     数据收集层                               │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
-│  │ GitHub Issues │  │  自动化脚本   │  │  人工审核     │      │
-│  │ (用户投稿)    │  │ (定时抓取)   │  │ (内容把关)    │      │
-│  └──────────────┘  └──────────────┘  └──────────────┘      │
-└─────────────────────────────────────────────────────────────┘
-        </pre>
+      <div class="chart-container">
+        <div class="chart-title">完整系统架构图</div>
+        <svg class="svg-chart" viewBox="0 0 800 520" width="800" height="520">
+          <!-- User Layer -->
+          <rect x="20" y="10" width="760" height="70" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+          <text x="400" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">用户层</text>
+          <rect x="60" y="40" width="120" height="28" rx="6" fill="white" stroke="#cbd5e1"/>
+          <text x="120" y="58" text-anchor="middle" font-size="10" fill="#475569">&#127760; 浏览器</text>
+          <rect x="220" y="40" width="120" height="28" rx="6" fill="white" stroke="#cbd5e1"/>
+          <text x="280" y="58" text-anchor="middle" font-size="10" fill="#475569">&#128269; 搜索引擎</text>
+          <rect x="380" y="40" width="120" height="28" rx="6" fill="white" stroke="#cbd5e1"/>
+          <text x="440" y="58" text-anchor="middle" font-size="10" fill="#475569">&#128240; RSS 客户端</text>
+          <rect x="540" y="40" width="120" height="28" rx="6" fill="white" stroke="#cbd5e1"/>
+          <text x="600" y="58" text-anchor="middle" font-size="10" fill="#475569">&#128241; 第三方 App</text>
+
+          <line x1="400" y1="80" x2="400" y2="105" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+          <!-- Frontend -->
+          <rect x="120" y="110" width="560" height="90" rx="10" fill="url(#gradPrimary)"/>
+          <text x="400" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="white">前端展示层 · GitHub Pages</text>
+          <rect x="160" y="150" width="140" height="32" rx="6" fill="rgba(255,255,255,0.15)"/>
+          <text x="230" y="170" text-anchor="middle" font-size="10" fill="white">Vanilla JS + CSS3</text>
+          <rect x="330" y="150" width="140" height="32" rx="6" fill="rgba(255,255,255,0.15)"/>
+          <text x="400" y="170" text-anchor="middle" font-size="10" fill="white">客户端渲染 JSON</text>
+          <rect x="500" y="150" width="140" height="32" rx="6" fill="rgba(255,255,255,0.15)"/>
+          <text x="570" y="170" text-anchor="middle" font-size="10" fill="white">Hash 路由 SPA</text>
+
+          <line x1="400" y1="200" x2="400" y2="225" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+          <!-- Data Layer -->
+          <rect x="120" y="230" width="560" height="90" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+          <text x="400" y="255" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">数据层（JSON 静态文件）</text>
+          <rect x="160" y="270" width="140" height="32" rx="6" fill="white" stroke="#bfdbfe"/>
+          <text x="230" y="290" text-anchor="middle" font-size="10" fill="#2563eb">offers.json</text>
+          <rect x="330" y="270" width="140" height="32" rx="6" fill="white" stroke="#bfdbfe"/>
+          <text x="400" y="290" text-anchor="middle" font-size="10" fill="#2563eb">companies.json</text>
+          <rect x="500" y="270" width="140" height="32" rx="6" fill="white" stroke="#bfdbfe"/>
+          <text x="570" y="290" text-anchor="middle" font-size="10" fill="#2563eb">config.json</text>
+
+          <line x1="400" y1="320" x2="400" y2="345" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+          <!-- Collection Layer -->
+          <rect x="120" y="350" width="560" height="90" rx="10" fill="url(#gradDark)"/>
+          <text x="400" y="375" text-anchor="middle" font-size="13" font-weight="700" fill="white">数据收集层</text>
+          <rect x="160" y="390" width="140" height="32" rx="6" fill="rgba(255,255,255,0.1)"/>
+          <text x="230" y="410" text-anchor="middle" font-size="10" fill="#cbd5e1">GitHub Issues</text>
+          <rect x="330" y="390" width="140" height="32" rx="6" fill="rgba(255,255,255,0.1)"/>
+          <text x="400" y="410" text-anchor="middle" font-size="10" fill="#cbd5e1">自动化脚本</text>
+          <rect x="500" y="390" width="140" height="32" rx="6" fill="rgba(255,255,255,0.1)"/>
+          <text x="570" y="410" text-anchor="middle" font-size="10" fill="#cbd5e1">人工审核</text>
+
+          <line x1="400" y1="440" x2="400" y2="465" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+          <!-- Sources -->
+          <rect x="20" y="470" width="760" height="40" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+          <text x="120" y="495" text-anchor="middle" font-size="10" fill="#475569">&#9881;&#65039; 官方 API</text>
+          <text x="280" y="495" text-anchor="middle" font-size="10" fill="#475569">&#127760; 官网公告</text>
+          <text x="440" y="495" text-anchor="middle" font-size="10" fill="#475569">&#128172; 社交媒体</text>
+          <text x="600" y="495" text-anchor="middle" font-size="10" fill="#475569">&#9997;&#65039; 用户投稿</text>
+        </svg>
       </div>
     </div>
   </section>
@@ -475,7 +920,7 @@
         <h2>一起构建这个开源项目</h2>
         <p>Free Token Guide 是一个社区驱动的开源项目，欢迎提交新活动、完善攻略、改进代码。</p>
         <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-          <a href="https://github.com/alandry/free-token-guide" target="_blank" rel="noopener" class="btn btn-primary" style="font-size: 1rem; padding: 0.875rem 2rem;">
+          <a href="https://github.com/alandery/free-token-guide1" target="_blank" rel="noopener" class="btn btn-primary" style="font-size: 1rem; padding: 0.875rem 2rem;">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
             Star on GitHub
           </a>
@@ -506,9 +951,8 @@
         <div class="footer-links">
           <h4>参与</h4>
           <ul>
-            <li><a href="https://github.com/alandry/free-token-guide/issues" target="_blank" rel="noopener">提交活动</a></li>
-            <li><a href="https://github.com/alandry/free-token-guide/blob/main/docs/05-implementation.md" target="_blank" rel="noopener">贡献指南</a></li>
-            <li><a href="https://github.com/alandry/free-token-guide" target="_blank" rel="noopener">GitHub 仓库</a></li>
+            <li><a href="https://github.com/alandery/free-token-guide1/issues" target="_blank" rel="noopener">提交活动</a></li>
+            <li><a href="https://github.com/alandery/free-token-guide1" target="_blank" rel="noopener">GitHub 仓库</a></li>
           </ul>
         </div>
         <div class="footer-links">
@@ -516,12 +960,11 @@
           <ul>
             <li><a href="#">免责声明</a></li>
             <li><a href="#">隐私政策</a></li>
-            <li><a href="#">使用条款</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p> 2024 Free Token Guide. 由 <a href="https://github.com/alandry" target="_blank" rel="noopener" style="color: var(--primary); text-decoration: none;">alandry</a> 发起构建。</p>
+        <p> 2024 Free Token Guide. 由 <a href="https://github.com/alandery" target="_blank" rel="noopener" style="color: var(--primary); text-decoration: none;">alandery</a> 发起构建。</p>
         <p style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.7;">所有活动信息以官方最新公告为准，本站仅做信息汇总。</p>
       </div>
     </div>
@@ -534,9 +977,7 @@
         <div class="modal-title">活动详情</div>
         <button class="modal-close" id="modal-close">&times;</button>
       </div>
-      <div class="modal-body" id="modal-body">
-        <!-- Populated by JS -->
-      </div>
+      <div class="modal-body" id="modal-body"></div>
     </div>
   </div>
 
