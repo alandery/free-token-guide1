@@ -4,7 +4,6 @@ class App {
     this.offers = [];
     this.filteredOffers = [];
     this.currentFilter = 'all';
-    this.currentTab = 'idea';
     this.init();
   }
 
@@ -220,18 +219,6 @@ class App {
     document.body.style.overflow = '';
   }
 
-  switchTab(tabName) {
-    this.currentTab = tabName;
-
-    document.querySelectorAll('.tab').forEach(t => {
-      t.classList.toggle('active', t.dataset.tab === tabName);
-    });
-
-    document.querySelectorAll('.tab-content').forEach(c => {
-      c.classList.toggle('active', c.id === `tab-${tabName}`);
-    });
-  }
-
   bindEvents() {
     // Filter buttons
     document.querySelectorAll('.filter-btn').forEach(btn => {
@@ -252,13 +239,6 @@ class App {
     document.getElementById('modal-close').addEventListener('click', () => this.closeModal());
     document.getElementById('offer-modal').addEventListener('click', (e) => {
       if (e.target.id === 'offer-modal') this.closeModal();
-    });
-
-    // Tabs
-    document.querySelectorAll('.tab').forEach(tab => {
-      tab.addEventListener('click', () => {
-        this.switchTab(tab.dataset.tab);
-      });
     });
 
     // Smooth scroll for nav links
